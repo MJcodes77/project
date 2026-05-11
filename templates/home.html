@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>الرئيسية</title>
+
+<style>
+body {
+    font-family: Arial;
+    background: #111;
+    color: white;
+    text-align: center;
+}
+
+.container {
+    margin-top: 50px;
+}
+
+iframe {
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(255,255,255,0.2);
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+    <h1>مرحبا بك 👋</h1>
+
+<video width="600" controls autoplay loop>
+    <source src="{{ url_for('static', filename='video.mp4') }}" type="video/mp4">
+</video>
+
+</div>
+
+</body>
+</html>
+
+
